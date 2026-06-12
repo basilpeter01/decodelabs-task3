@@ -1,12 +1,8 @@
-# node_modules - installed via npm install
+# node_modules 
 node_modules/
 
 # environment variables
 .env
-
-# SQLite database file (will be created when server runs)
-*.db
-*.sqlite
 
 # log files
 *.log
