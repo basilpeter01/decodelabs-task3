@@ -1,0 +1,19 @@
+# node_modules - installed via npm install
+node_modules/
+
+# environment variables
+.env
+
+# SQLite database file (will be created when server runs)
+*.db
+*.sqlite
+
+# log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor folders
+.vscode/
