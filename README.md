@@ -53,7 +53,7 @@ backend/
   db.js              Connects to MongoDB using the URI from .env
   models/
     User.js          Mongoose schema and model for users
-  .env               MONGO_URI=mongodb://localhost:27017/decodelabs
+  .env               MONGO_URI
 ```
 
 ---
