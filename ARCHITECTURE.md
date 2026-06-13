@@ -1,4 +1,4 @@
-# Architecture — DecodeLabs Intern Portal
+# Overall Architecture 
 
 ---
 
